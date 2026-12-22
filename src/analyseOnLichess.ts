@@ -1,5 +1,5 @@
-import { extractPgn } from './adapters/pgn';
 import { importPgn } from './adapters/lichess';
+import { extractPgn } from './adapters/pgn';
 import { extractGameId, getStoredLichessUrl, saveLichessUrl } from './storage';
 
 /** Pulls the PGN from chess.com, imports it to Lichess, and opens the analysis page. */

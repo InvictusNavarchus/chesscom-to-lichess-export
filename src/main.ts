@@ -1,5 +1,5 @@
-import { isButtonInjected, injectButton, setButtonState } from './button';
 import { analyseOnLichess } from './analyseOnLichess';
+import { injectButton, isButtonInjected, setButtonState } from './button';
 import { extractGameId, getStoredLichessUrl } from './storage';
 
 const GAME_PATH_FRAGMENTS = ['/game/', '/play/'];
